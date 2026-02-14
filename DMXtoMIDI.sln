@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMXtoMIDI", "DMXtoMIDI\DMXtoMIDI.csproj", "{A309E76D-A834-41A1-A4B6-7712E3C85DDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A309E76D-A834-41A1-A4B6-7712E3C85DDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A309E76D-A834-41A1-A4B6-7712E3C85DDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A309E76D-A834-41A1-A4B6-7712E3C85DDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A309E76D-A834-41A1-A4B6-7712E3C85DDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {051FF082-328B-4B59-BAE4-508CF40F102F}
+	EndGlobalSection
+EndGlobal
